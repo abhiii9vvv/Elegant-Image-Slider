@@ -37,5 +37,3 @@ MIT License - Feel free to use and modify as you wish!
 ---
 
 ⭐ If you like this project, please give it a star on GitHub! ⭐
-
-[View Live Demo](https://abhiii9vvv.github.io/Elegant-Image-Slider/) | [Report Issues](https://github.com/abhiii9vvv/Elegant-Image-Slider/issues)
